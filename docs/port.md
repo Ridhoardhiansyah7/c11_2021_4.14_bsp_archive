@@ -5,7 +5,7 @@ Port ROM allows us to run ROMs from other phones to this device. For 32-bit ROMs
 ### List Port ROM
 * 32BIT ROM
   * Android 12 (SDK31)
-    * [HIOS11 From Tecno POP7](https://www.mediafire.com/file/mkfaoxpdldpxt7v/POP7_FOR_RMX3231_RMX3235.rar/file?action=check)
+    * [HIOS11 From Tecno POP7](https://www.mediafire.com/file/hyz4a8vtd73rghy/HIOS11_FOR_RMX3231_RMX3235.rar/file)
     * ItelOS From Itel S18
     * [Realme UI GO From Realme c30s](https://www.mediafire.com/file/j7smfae2medkurc/RC30S_ROM_FOR_RC11_2021_AND_NARZO_50I.rar/file?action=check)
   * Android 13 (SDK33)
@@ -17,7 +17,7 @@ Port ROM allows us to run ROMs from other phones to this device. For 32-bit ROMs
     * XOS13 From Infinix Smart8
     * [MYOS13 From ZTE A54](https://www.mediafire.com/file/43j0j7f4o4fga9j/ZTE_A54_FOR_RMX3231_RMX3235.rar/file?action=check)
     * [ONEUI5 From Samsung A03](https://www.mediafire.com/file/zc24icp2cgytsen/A035F_FOR_RMX3231_RMX3235.rar/file?action=check)
-    * [HIOS13 From Tecno Pop8](https://www.mediafire.com/file/ds7wu459l21jmfx/TECNO_POP8_FOR_RMX3231_RMX3235.rar/file?action=check)
+    * [HIOS13 From Tecno Pop8](https://www.mediafire.com/file/8gkaehwy2jt89f0/HIOS13_FOR_RMX3231_RMX3235.rar/file)
     * DOKEUI4.0 From BlackView A52
     * ColPadOS From Colpad cp12
   * Android 14 (SDK34)
