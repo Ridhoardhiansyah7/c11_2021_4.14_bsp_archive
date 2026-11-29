@@ -9,7 +9,7 @@ LK sebagai bootloadernya dan pada perangkat dengan BSP yg lebih baru
 * Menghapus warning message yg ditampilkan saat boot
 * Ketika tombol power dan vol down ditekan bersamaan = reboot recovery
 * Ketika tombol power dan vol up ditekan bersamaan = reboot fastboot
-* Mengganti public key di UBoot stock(pada fungsi ```sprd_get_vboot_key*()```) dengan public key vbmeta custom kamu, sehingga custom signed vbmeta dapat di boot dengan baik
+* Mengganti public key di UBoot stock(pada fungsi ```sprd_get_vboot_key()```) dengan public key vbmeta custom kamu, sehingga custom signed vbmeta dapat di boot dengan baik, gunakan repo ini untuk [melakukannya](https://github.com/Ridhoardhiansyah7/action_sprd_custom_signed_vbmeta)
 
 ### Bagaimana UBoot di patch
 * Remove warning
@@ -77,7 +77,7 @@ LK sebagai bootloadernya dan pada perangkat dengan BSP yg lebih baru
       ```
 * Mengganti publickey pada uboot agar custom signed vbmeta bisa di boot
   *  Apa fungsinya ?
-    *  Dengan mengganti pubkey yg ada di uboot khususnya pada fungsi ```sprd_get_vboot_key*()``` memungkinkan kita menggunakan vbmeta custom yg ditandatangani dengan kunci kita sendiri,dengan demikian, kita bisa melakukan booting custom modifikasi boot,dtbo, dll yg di chained ke vbmeta baik saat bootloader terkunci maupun tidak, berikut caranya
+    *  Dengan mengganti pubkey yg ada di uboot khususnya pada fungsi ```sprd_get_vboot_key()``` memungkinkan kita menggunakan vbmeta custom yg ditandatangani dengan kunci kita sendiri,dengan demikian, kita bisa melakukan booting custom modifikasi boot,dtbo, dll yg di chained ke vbmeta baik saat bootloader terkunci maupun tidak, berikut caranya
     * Ketahui terlebih dahulu, publickey yg di log ke ```uboot_log```:
     * ```sh
         $ adb pull /dev/block/by-name/uboot_log
